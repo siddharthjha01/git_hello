@@ -20,3 +20,4 @@ function startRandomStory() {
 
 startRandomStory();
 console.log("change by me!");
+console.log("change by me2!");
